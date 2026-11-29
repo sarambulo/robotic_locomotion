@@ -37,8 +37,6 @@ This milestone is intentionally simple and transparent. The goal is to verify th
 ```bash
 conda activate robotics
 pip install -r requirements.txt
-python -m pytest -q
-python week1_manual_control.py
 ```
 
 ## Observation and action vectors

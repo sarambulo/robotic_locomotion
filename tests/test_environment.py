@@ -2,7 +2,7 @@ import numpy as np
 import pytest
 from gymnasium import spaces
 
-from environment.env import RobotEnv
+from environments.env import RobotEnv
 
 
 def test_environment_exposes_expected_spaces_and_defaults():

@@ -12,7 +12,7 @@ from pathlib import Path
 
 import numpy as np
 
-from environment.env import RobotEnv
+from environments.env import RobotEnv
 
 
 def run_episode_with_random_policy(env: RobotEnv, seed: int, episode_length: int) -> dict:

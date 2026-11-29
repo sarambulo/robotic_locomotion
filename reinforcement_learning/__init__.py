@@ -1,14 +1,9 @@
 """Reinforcement learning utilities for the robotic locomotion project."""
 
-from .buffers import PPOBuffer, RolloutBuffer
-from .networks import ContinuousActorCritic, DiscreteActorCritic
-from .training import GAE, PPOTrainer
-
-__all__ = [
-    "ContinuousActorCritic",
-    "DiscreteActorCritic",
-    "GAE",
-    "PPOBuffer",
-    "PPOTrainer",
-    "RolloutBuffer",
-]
+from .buffers import PPOReplayBuffer, Episode
+from .gae import GAE
+from .decoders import DiscreteActionsDecoder, ContinuousActionsDecoder, ValueFunctionDecoder
+from .encoders import MlpEncoder
+from .training import ppo_algorithm
+from .agent import Agent
+from .policies import Policy, Critic
